@@ -24,3 +24,21 @@ La empresa Cloud conversion tool desea crear una página web que permita a los u
 
 # Esfuerzo estimado:
 32 Horas/Hombre por semana. 
+
+# Modelo de contexto:
+
+![image](https://user-images.githubusercontent.com/54257496/232347173-6c4bb33c-53a0-4ee6-9219-c9d688d19467.png)
+
+# Modelo dominio de problema:
+
+![image](https://user-images.githubusercontent.com/54257496/232346212-ed73e7ab-839e-464d-ab2b-4aaa2ef59b55.png)
+
+# Vista Funcional - Modelo de componentes:
+
+![image](https://user-images.githubusercontent.com/54257496/232345420-9bc8bc0c-16f8-4167-93b1-9aa5b0fc90d4.png)
+
+# Modelo de despliegue: 
+
+![image](https://user-images.githubusercontent.com/54257496/232346222-b0b811e4-abb2-42bb-9857-c406d1e603ad.png)
+
+
