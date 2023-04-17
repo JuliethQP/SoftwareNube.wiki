@@ -1,2 +1,1 @@
-https://uniandes-my.sharepoint.com/:u:/g/personal/j_quinchia_uniandes_edu_co/EUsMJWT5aBpMkB_XDO-hNhUBC_gkJA3vqeCbp-YIO1-E4w?e=56c65k
-
+https://uniandes-my.sharepoint.com/personal/j_quinchia_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=53123aef8f2143088fefcbcf133ed8df&e=0WZT3G
