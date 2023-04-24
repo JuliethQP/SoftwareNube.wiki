@@ -1,13 +1,15 @@
-## Analisis de capacidad docker
+## Analisis de capacidad docker 
 
 
 [Analisis de capacidad.pdf](https://github.com/JuliethQP/SoftwareNube/files/11246373/Analisis.de.capacidad.pdf)
 
 
-## Analisis de capacidad maquinas virtual Google cloud
-
-
-
+## Analisis de capacidad maquinas virtual Google cloud Entrega 2 
 
 [Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/JuliethQP/SoftwareNube/files/11306517/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/JuliethQP/SoftwareNube/files/11306518/Arquitectura.conclusiones.y.consideraciones.pdf)
+
+## Video Sustentación Entrega 2:
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/Ec7Luh0Cme9OomPbw7nqDL0Bby-YLmJw3YdUDRqmt459zg?e=Fn0jtW
+
