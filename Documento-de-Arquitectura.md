@@ -40,7 +40,6 @@ La empresa Cloud conversion tool desea crear una página web que permita a los u
 # Modelo de despliegue: 
 
 
-![Diagrama sin título-Despliegue drawio](https://user-images.githubusercontent.com/60898371/233884197-616ab9a4-9dac-416e-a0f4-1de7c25a0432.png)
-
+![Diagrama sin título-Despliegue](https://user-images.githubusercontent.com/60898371/236729020-0a90e7b0-9974-45ba-950e-3398cb985c8e.jpg)
 
 
