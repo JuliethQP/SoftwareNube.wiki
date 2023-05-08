@@ -1,3 +1,9 @@
+## SEMANA 5
+# Archivo analisis: 
+[Arquitectura, conclusiones y consideraciones.docx](https://github.com/JuliethQP/SoftwareNube/files/11417640/Arquitectura.conclusiones.y.consideraciones.docx)
+#video
+
+
 ## Analisis de capacidad docker 
 
 
