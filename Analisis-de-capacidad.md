@@ -1,5 +1,6 @@
 ## Archivo analisis - semana 6
 ## video sustentación - semana 6
+https://uniandes-my.sharepoint.com/:v:/r/personal/c_suarezg_uniandes_edu_co/Documents/Sustentaci%C3%B3n%20entrega%20Semana%206.mp4?csf=1&web=1&e=2NfIR0
 
 ## Archivo analisis - semana 5: 
 [Arquitectura, conclusiones y consideraciones.docx](https://github.com/JuliethQP/SoftwareNube/files/11417680/Arquitectura.conclusiones.y.consideraciones.docx)
