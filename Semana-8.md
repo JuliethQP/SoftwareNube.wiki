@@ -1,9 +1,14 @@
 ## Consideraciones 
 ## Diagrama de despliegue 
-Se tiene el despliegue de la capa web, en este caso el conversorapi, en cloud run service, una plataforma totalmente administrada, en la que no se tiene que aprovisionar infraestructura por adelantado, se usó un contenedor para su implementación.
-La capa web almacena los datos de los usuarios en cloud sql usa una base de datos relacion de PostgreSQL.
+Se tiene el despliegue de la capa web, en este caso el conversorapi, en cloud run service, una plataforma totalmente administrada, en la que no se tiene que aprovisionar infraestructura por adelantado, para esto se usó un contenedor para su implementación.
+La capa web almacena los datos en cloud sql, esta usa una base de datos relacion de PostgreSQL.
+Adicional, de acuerdo al diagrama, se tiene que el cloud run de la capa web, esta enviando mensajes a cloud pub/sub, indicandole información de un nuevo archivo, asimismo, cloud run (conversorapi) almacena el nuevo archivo en cloud storage. 
 
-![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/de77a82b-5fdf-42c4-9918-6180c03f9a08)
+De igual modo, se tiene un cloud run en el que esta alojado la capa worker, que esta leyendo constantemente el cloud pub/sub, extrayendo los mensaje para procesar. Este worker lee el mensaje, realiza el proceso de conversión de arhivos al formato deseado, y carga el archivo convertido en cloud storage y finalmente actualiza en la base de datos el estado del archivo de 0 a 1, 1 indicando que este fue convertido en el formato solicitado. 
+
+![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/600c9739-bdb4-4a96-a722-d2b8925bcb0b)
+
+
 
 ## Postman 
 Consideraciones: Se realizó parte de la implementación
