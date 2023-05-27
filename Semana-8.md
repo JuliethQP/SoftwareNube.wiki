@@ -1,5 +1,6 @@
 ## Diagrama de despliegue 
-![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/e4a606f6-8918-46de-bf2b-481834359684)
+
+![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/de77a82b-5fdf-42c4-9918-6180c03f9a08)
 
 ## Postman 
 Consideraciones: Se realizo parte de la implementación
