@@ -1,4 +1,7 @@
+## Consideraciones 
 ## Diagrama de despliegue 
+Se tiene el despliegue de la capa web, en este caso el conversorapi, en cloud run service, una plataforma totalmente administrada, en la que no se tiene que aprovisionar infraestructura por adelantado, se usó un contenedor para su implementación.
+La capa web almacena los datos de los usuarios en cloud sql usa una base de datos relacion de PostgreSQL.
 
 ![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/de77a82b-5fdf-42c4-9918-6180c03f9a08)
 
