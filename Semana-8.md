@@ -1,4 +1,4 @@
-## Consideraciones 
+
 ## Diagrama de despliegue 
 Se tiene el despliegue de la capa web, en este caso el conversorapi, en cloud run service, una plataforma totalmente administrada, en la que no se tiene que aprovisionar infraestructura por adelantado, para esto se usó un contenedor para su implementación.
 La capa web almacena los datos en cloud sql, esta usa una base de datos relacion de PostgreSQL.
@@ -8,10 +8,13 @@ De igual modo, se tiene un cloud run en el que esta alojado la capa worker, que 
 
 ![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/600c9739-bdb4-4a96-a722-d2b8925bcb0b)
 
+## Consideraciones 
+
+* Hay que tener en cuenta que para el desarrollo de esta etapa del proyecto, los recursos de google cloud llegaron a su máximo, por lo cual fue necesario en otra cuenta diferente a la utilizada en las semanas anteriores, crear un nuevo proyecto, crear una nueva base de datos, y un cloud run en que se alojó la capa web. 
 
 
 ## Postman 
-Consideraciones: Se realizó parte de la implementación
+Consideraciones: Se realizó solo una parte del diagrama
 
 * Creacion de base de datos usando cloud sql
 * Despliegue en cloud run de la capa web (conversorapi)
