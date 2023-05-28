@@ -6,13 +6,17 @@ Adicional, de acuerdo al diagrama, se tiene que el cloud run de la capa web, est
 
 De igual modo, se tiene un cloud run en el que esta alojado la capa worker, que esta leyendo constantemente el cloud pub/sub, extrayendo los mensaje para procesar. Este worker lee el mensaje, realiza el proceso de conversión de arhivos al formato deseado, y carga el archivo convertido en cloud storage y finalmente actualiza en la base de datos el estado del archivo de 0 a 1, 1 indicando que este fue convertido en el formato solicitado. 
 
+En compute engine se alojo el jmter para la realización de las pruebas de carga.
+
 ![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/600c9739-bdb4-4a96-a722-d2b8925bcb0b)
 
 ## Consideraciones y limitaciones 
 
 * Hay que tener en cuenta que, para el desarrollo de esta etapa del proyecto, los recursos de Google cloud llegaron a su máximo, por lo cual fue necesario en otra cuenta diferente a la utilizada en las semanas anteriores, crear un nuevo proyecto, crear una nueva base de datos, y crear un cloud run en que se alojó la capa web. 
 
-* Es importante tener en cuenta los recursos que Google cloud nos provee para la realización de pruebas de sobre carga, ya que puede tener limitaciones a la hora de las implementaciones
+* Es importante tener en cuenta que al realizar pruebas de carga, u operaciones masivas  puede tener un alto consumo de los recursos que fueron otorgados por Google gloud. A continuación se muestra una imagen de los sobre cargos adicionales a los créditos en la cuenta suspendida. 
+![image](https://github.com/JuliethQP/SoftwareNube/assets/60898371/cca7c39d-bd10-4c88-b2b5-779509d1890b)
+
 
 
 ## Vídeo
