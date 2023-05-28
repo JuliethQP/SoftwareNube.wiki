@@ -8,10 +8,15 @@ De igual modo, se tiene un cloud run en el que esta alojado la capa worker, que 
 
 ![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/600c9739-bdb4-4a96-a722-d2b8925bcb0b)
 
-## Consideraciones 
+## Consideraciones y limitaciones 
 
-* Hay que tener en cuenta que para el desarrollo de esta etapa del proyecto, los recursos de google cloud llegaron a su máximo, por lo cual fue necesario en otra cuenta diferente a la utilizada en las semanas anteriores, crear un nuevo proyecto, crear una nueva base de datos, y un cloud run en que se alojó la capa web. 
+* Hay que tener en cuenta que, para el desarrollo de esta etapa del proyecto, los recursos de Google cloud llegaron a su máximo, por lo cual fue necesario en otra cuenta diferente a la utilizada en las semanas anteriores, crear un nuevo proyecto, crear una nueva base de datos, y crear un cloud run en que se alojó la capa web. 
 
+* Es importante tener en cuenta los recursos que Google cloud nos provee para la realización de pruebas de sobre carga, ya que puede tener limitaciones a la hora de las implementaciones
+
+
+## Vídeo
+url: 
 
 ## Postman 
 Consideraciones: Se realizó solo una parte del diagrama
