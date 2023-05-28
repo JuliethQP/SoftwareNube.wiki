@@ -13,7 +13,7 @@ En compute engine se alojo el jmter para la realización de las pruebas de carga
 ## Consideraciones y limitaciones 
 
 * Hay que tener en cuenta que, para el desarrollo de esta etapa del proyecto, los recursos de Google cloud llegaron a su máximo, por lo cual fue necesario en otra cuenta diferente a la utilizada en las semanas anteriores, crear un nuevo proyecto, crear una nueva base de datos, y crear un cloud run en que se alojó la capa web.
-* Una equivocación en el uso de la plataforma puede salir costoso.
+* Una equivocación en el uso de la plataforma puede salir costoso, por ende es importante tener configuraciones que permitan estar alerta a los costos generados.
 * Es importante tener en cuenta que, al realizar pruebas de carga, u operaciones masivas puede tener un alto consumo de los recursos que fueron otorgados por Google cloud. A continuación, se muestra una imagen de los sobre cargos adicionales a los créditos en la cuenta suspendida
 
 ![image](https://github.com/JuliethQP/SoftwareNube/assets/60898371/cca7c39d-bd10-4c88-b2b5-779509d1890b)
