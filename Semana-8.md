@@ -19,7 +19,7 @@ En compute engine se alojo el jmter para la realización de las pruebas de carga
 
 ![image](https://github.com/JuliethQP/SoftwareNube/assets/60898371/cca7c39d-bd10-4c88-b2b5-779509d1890b)
 
-## Ventajas de usar servicio en la nube 
+## Ventajas de usar servicios en la nube 
 * Migrar a la nube ahorra costos de gastos de capital en las instalacione
 * Se incluyen actualizaciones y mantenimiento continuo.
 * La configuración puede ocurrir mientras se deja la base del código subyacente sin cambios
