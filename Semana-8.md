@@ -28,7 +28,7 @@ En Compute Engine se instancia una VM con la herramienta JMeter instalada para l
 * La configuración puede ocurrir mientras se deja la base del código subyacente sin cambios
 
 ## Vídeo
-url: 
+url: https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/Ef3v_09M5atIirRYFZYOnWYBGTpjeQLk1fyOLD9s0jKnFQ?e=pvM1YI
 
 ## Postman 
 Consideraciones: Se realizó solo una parte del diagrama
