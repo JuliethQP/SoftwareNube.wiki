@@ -9,8 +9,9 @@ Adicional, de acuerdo con el diagrama, se tiene que el Cloud Run de la capa web,
 De igual manera, se tiene un Cloud Run en el que está alojada la capa worker, que está leyendo constantemente el Cloud Pub/Sub, extrayendo los mensajes a procesar. Este worker lee el mensaje, realiza el proceso de conversión de archivos al formato deseado, y carga el archivo convertido en Cloud Storage y finalmente actualiza en la base de datos el estado del archivo de 0 a 1, donde 1 indica que este archivo fue comprimido en el formato solicitado. 
 
 En Compute Engine se instancia una VM con la herramienta JMeter instalada para la realización de las pruebas de carga.
+![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/86109537-ea4a-4446-98c6-a7cdc762ce70)
 
-![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/600c9739-bdb4-4a96-a722-d2b8925bcb0b)
+
 
 ## Consideraciones y limitaciones 
 
