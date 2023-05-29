@@ -1,12 +1,12 @@
 
 ## Diagrama de despliegue 
-Se tiene el despliegue de la capa web, en este caso el conversorapi, en cloud run service, una plataforma totalmente administrada, en la que no se tiene que aprovisionar infraestructura por adelantado, para lograr esto se usó un contenedor para su implementación.
+Se tiene el despliegue de la capa web, en este caso el conversorapi, en Cloud Run Service, una plataforma totalmente administrada, en la que no se tiene que aprovisionar infraestructura por adelantado, para lograr esto se usó un contenedor para su implementación.
 
 La capa web almacena los datos en Cloud SQL que usa una base de datos relacional de PostgreSQL.
 
-Adicional, de acuerdo con el diagrama, se tiene que el Cloud Run de la capa web, está enviando mensajes a Cloud Pub/Sub, indicándole información de un nuevo archivo, asimismo, Cloud Run (conversorapi) almacena el nuevo archivo en Cloud Storage. 
+Adicionalmente, de acuerdo con el diagrama, se tiene que el Cloud Run de la capa web, está enviando mensajes a Cloud Pub/Sub, indicándole información de un nuevo archivo, asimismo, Cloud Run (conversorapi) almacena el nuevo archivo en Cloud Storage. 
 
-De igual manera, se tiene un Cloud Run en el que está alojada la capa worker, que está leyendo constantemente el Cloud Pub/Sub, extrayendo los mensajes a procesar. Este worker lee el mensaje, realiza el proceso de conversión de archivos al formato deseado, y carga el archivo convertido en Cloud Storage y finalmente actualiza en la base de datos el estado del archivo de 0 a 1, donde 1 indica que este archivo fue comprimido en el formato solicitado. 
+Por otra parte, se tiene la capa worker la cual se encuentra alojada en otro Cloud Run que recibe las peticiones que envía el Cloud Pub/Sub con la información de los mensajes a procesar. Este worker lee el mensaje, realiza el proceso de conversión de archivos al formato deseado, y carga el archivo convertido en Cloud Storage y finalmente actualiza en la base de datos el estado del archivo de 0 a 1, donde 1 indica que este archivo fue comprimido en el formato solicitado. 
 
 En Compute Engine se instancia una VM con la herramienta JMeter instalada para la realización de las pruebas de carga.
 ![Diagrama final](https://github.com/JuliethQP/SoftwareNube/assets/60898371/86109537-ea4a-4446-98c6-a7cdc762ce70)
